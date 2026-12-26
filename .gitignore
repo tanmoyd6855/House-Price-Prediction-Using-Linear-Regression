@@ -1,0 +1,17 @@
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.sqlite*
+*.log
+var/
+.ipynb_checkpoints/
+.vscode/
+*.tmp
+*.zip
+
+.nivasa/

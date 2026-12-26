@@ -1,0 +1,18 @@
+{
+  "raw_rows": 13320,
+  "invalid_or_outside_scope": 246,
+  "duplicates": 693,
+  "retained": 12381,
+  "locations": 1243,
+  "missing": {
+    "location": 0,
+    "total_sqft": 0,
+    "bhk": 0,
+    "bath": 56,
+    "balcony": 538,
+    "area_type": 0,
+    "price": 0
+  },
+  "source_sha256": "7b3e1361fcb64348d49eeb83d1e976738dc64bc978536df3438cf7b36f601b28",
+  "cleaned_sha256": "090b7800cc0ee14e0b398d98fc3ed87f194e4b991920e7cc4f8bd13db2b269cb"
+}

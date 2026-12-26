@@ -1,0 +1,61 @@
+{
+  "version": "20261225T150732292989Z",
+  "trained_utc": "2026-12-25T15:07:32.292989+00:00",
+  "model": "Extra Trees",
+  "params": {
+    "model__max_depth": null,
+    "model__max_features": 0.75,
+    "model__min_samples_leaf": 4,
+    "model__n_estimators": 240
+  },
+  "seed": 42,
+  "quick": false,
+  "rows": 12381,
+  "splits": {
+    "train": 8667,
+    "selection": 928,
+    "calibration": 929,
+    "test": 1857
+  },
+  "sklearn": "1.6.1",
+  "python": "3.9.25",
+  "input_sha256": "090b7800cc0ee14e0b398d98fc3ed87f194e4b991920e7cc4f8bd13db2b269cb",
+  "input_name": "cleaned_house_data.csv",
+  "cleaning": {
+    "raw_rows": 12381,
+    "invalid_or_outside_scope": 0,
+    "duplicates": 0,
+    "retained": 12381,
+    "locations": 1243,
+    "missing": {
+      "location": 0,
+      "total_sqft": 0,
+      "bhk": 0,
+      "bath": 56,
+      "balcony": 538,
+      "area_type": 0,
+      "price": 0
+    }
+  },
+  "features": [
+    "location",
+    "total_sqft",
+    "bhk",
+    "bath",
+    "balcony",
+    "area_type"
+  ],
+  "target": "price",
+  "unit": "INR lakh",
+  "test": {
+    "mae": 30.394626484333266,
+    "mse": 4959.219198128518,
+    "rmse": 70.42172390767297,
+    "r2": 0.6907651666912125,
+    "coverage": 0.901453957996769,
+    "mean_width": 108.575549535308,
+    "median_ae": 13.008319255662698
+  },
+  "nominal_coverage": 0.9,
+  "conformal_q": 0.4729399429447036
+}
