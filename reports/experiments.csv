@@ -1,0 +1,2 @@
+version,model,mode,data,validation_rmse,mae,mse,rmse,r2,coverage,mean_width,median_ae,params
+20261225T150732292989Z,Extra Trees,full,090b7800cc0ee14e0b398d98fc3ed87f194e4b991920e7cc4f8bd13db2b269cb,94.16501729145313,30.394626484333266,4959.219198128518,70.42172390767297,0.6907651666912125,0.901453957996769,108.575549535308,13.008319255662698,"{""model__max_depth"": null, ""model__max_features"": 0.75, ""model__min_samples_leaf"": 4, ""model__n_estimators"": 240}"

@@ -1,0 +1,7 @@
+* text=auto
+*.cmd text eol=crlf
+*.csv text eol=lf
+*.json text eol=lf
+*.pkl binary
+*.png binary
+*.ipynb -text

@@ -1,0 +1,24 @@
+{
+  "base_lakh": 112.68167378843145,
+  "property": {
+    "location": "Frazer Town",
+    "total_sqft": 1700.0,
+    "bhk": 3,
+    "bath": 3.0,
+    "balcony": 1.0,
+    "area_type": "Super built-up Area"
+  },
+  "contributions_lakh": {
+    "total_sqft": -0.12466663231598359,
+    "bhk": 1.4181567375666233,
+    "bath": 7.748861960215409,
+    "balcony": 0.5388869681714492,
+    "sqft_per_bedroom": -4.888346675879418,
+    "bath_missing": -0.0066524347383224314,
+    "balcony_missing": -0.24107062113648842,
+    "location": 60.14304099747031,
+    "area_type": -10.860774274086332
+  },
+  "raw_lakh": 166.4091098136987,
+  "sample_size": 160
+}

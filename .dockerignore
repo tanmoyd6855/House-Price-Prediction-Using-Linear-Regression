@@ -1,0 +1,14 @@
+.env*
+.git
+.venv
+var
+**/__pycache__
+.pytest_cache
+*.sqlite*
+data
+notebooks
+docs
+runs
+tests
+
+.nivasa

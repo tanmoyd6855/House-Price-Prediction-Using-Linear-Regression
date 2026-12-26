@@ -1,0 +1,48 @@
+#MainMenu, footer, [data-testid="stToolbarActions"], [data-testid="stAppDeployButton"] {visibility:hidden}
+[data-testid="stHeader"] {background:transparent; height:2.6rem}
+[data-testid="stMainBlockContainer"] {max-width:1300px;padding:2.25rem 3.5rem 3rem}
+[data-testid="stSidebar"] {background:#102f31; min-width:250px;max-width:250px}
+[data-testid="stSidebarContent"] [data-testid="stMarkdownContainer"] p {color:#d7ebe4}
+[data-testid="stSidebarHeader"] {height:3rem}
+[data-testid="stSidebarUserContent"] {padding:0 1.25rem}
+[data-testid="stSidebar"] [role="radiogroup"] {gap:5px}
+[data-testid="stSidebar"] [role="radiogroup"] label {width:100%;padding:10px 12px;margin:0;border-radius:8px}
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {background:#1c4545}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {background:#225354;box-shadow:inset 3px 0 #8bd8b3}
+[data-testid="stSidebar"] [role="radiogroup"] label>div:first-child {display:none}
+[data-testid="stSidebar"] [role="radiogroup"] label p {font-size:15px;display:flex;gap:12px;align-items:center}
+[data-testid="stSidebar"] [data-testid="stIconMaterial"] {color:#91ded1}
+.brand {font-weight:650;letter-spacing:-1px;color:#f6faf7;font-size:26px;display:flex;align-items:center;gap:11px;padding:5px 8px 25px}
+.sidecap,.eyebrow {font-size:11px;letter-spacing:1.6px;font-weight:700;text-transform:uppercase}
+.sidecap {color:#9bbfba;padding:0px 12px}
+.eyebrow {color:#087469;margin-bottom:5px}
+.sidefoot {padding:22px 11px 0;border-top:1px solid #386060;margin-top:35px;color:#b6cfcc;font-size:13px;line-height:1.65}
+.sidefoot strong {font-weight:600;color:#f6fcff}
+.title {font-size:clamp(30px,3vw,40px);font-weight:650;letter-spacing:-1.55px;line-height:1.16;color:#143739;margin:4px 0 8px}
+.deck {color:#577072;font-size:15px;line-height:1.5}
+.topline {display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.online {border-radius:16px;font-size:12px;padding:5px 12px;background:#dff0e7;color:#106556;font-weight:600}
+.online:before {content:'';display:inline-block;width:7px;height:7px;background:#178465;border-radius:50%;margin-right:7px}
+[data-testid="stForm"],[data-testid="stVerticalBlockBorderWrapper"] {border-color:#dde4df}
+[data-testid="stForm"] {background:white;border-radius:16px;padding:1.35rem 1.5rem}
+[data-testid="stForm"] label p {font-size:14px;color:#264445;font-weight:500}
+[data-baseweb="select"]>div,[data-baseweb="input"] {background:#f6f8f6;border:1px solid #dce6e1;border-radius:9px}
+[data-testid="stFormSubmitButton"] button {min-height:46px;border-radius:9px;font-weight:600}
+[data-testid="stMetric"] {background:white;border-radius:13px;padding:15px 18px;border:1px solid #e0e8e3}
+[data-testid="stMetricValue"] {font-weight:600;letter-spacing:-1px;font-size:27px}
+h3 {font-size:20px!important;letter-spacing:-.45px!important;color:#173738}
+.quote {position:relative;overflow:hidden;background:#103f40;color:white;border-radius:16px;padding:26px}
+.quote .eyebrow {color:#a8dacf}
+.amount {font-size:clamp(30px,3vw,45px);font-weight:650;letter-spacing:-1.4px;line-height:1.3}
+.context {font-size:14px;color:#cae3db;margin-top:6px;line-height:1.55}
+.ruler {height:4px;background:#71bdab;position:relative;border-radius:4px;margin:35px 0 9px}
+.ruler:before {content:'';width:12px;height:12px;position:absolute;left:calc(50% - 7px);top:-6px;border-radius:10px;background:#ffce83;border:2px solid #173b37}
+.range {display:flex;justify-content:space-between;font-weight:600;font-size:16px}
+.caption {font-size:13px;color:#b8d8d2;line-height:1.5;margin-top:9px}
+.sky {width:100%;margin:10px 0 -30px;display:block}
+.callout {background:#e7efea;border-radius:12px;padding:16px 19px;color:#355954;font-size:14px;line-height:1.6}
+@media(max-width:900px) {[data-testid="stMainBlockContainer"]{padding:3rem 1rem 2rem}[data-testid="stForm"]{padding:1rem}.quote{padding:20px}}
+[data-testid="stSidebarUserContent"] {padding:0}
+[data-testid="stSidebar"] [role="radiogroup"] label p {white-space:nowrap}
+.brand:before {content:"";width:34px;height:36px;background:center/contain no-repeat url(brand.svg)}
+.sky {background:center bottom/contain no-repeat url(skyline.svg);aspect-ratio:400/87}
